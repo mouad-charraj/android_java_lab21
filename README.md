@@ -34,8 +34,6 @@ L'application contient notamment :
 
 
 
-`Lien video demo : a ajouter`
-
 ## Auteur
 
 CHARRAJ Mouad
